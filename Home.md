@@ -22,6 +22,8 @@ Welcome to the 7376221SE117 wiki!
 <img width="960" alt="Screenshot 2023-11-27 151331" src="https://github.com/jsri18/7376221SE117/assets/152054525/f68b4ce8-e5f0-4e9f-aba0-9f73de7aa94f">
 <img width="960" alt="image" src="https://github.com/jsri18/7376221SE117/assets/152054525/c552916c-e51a-4f39-a525-d72aae77645b">
 <img width="559" alt="image" src="https://github.com/jsri18/7376221SE117/assets/152054525/89bea18f-5e60-4f74-9953-9a4128577cef">
+<img width="947" alt="image" src="https://github.com/jsri18/7376221SE117/assets/152054525/59e71069-c95b-488c-9e95-560d9507d917">
+
 
 
 
