@@ -5,6 +5,9 @@ Welcome to the 7376221SE117 wiki!
 <img width="960" alt="image" src="https://github.com/jsri18/7376221SE117/assets/152054525/80fab843-0905-4d5e-956d-dd3a141569b8">
 <img width="960" alt="image" src="https://github.com/jsri18/7376221SE117/assets/152054525/d53eb93d-4ba9-478e-8c48-15d3ab92ed5d">
 <img width="960" alt="image" src="https://github.com/jsri18/7376221SE117/assets/152054525/5b19adce-f220-4fef-846b-61fbbb43fc2e">
+<img width="960" alt="Screenshot 2023-11-27 120814" src="https://github.com/jsri18/7376221SE117/assets/152054525/50a48a10-a82c-4c94-adb6-be3ebae465c9">
+
+
 
 
 
